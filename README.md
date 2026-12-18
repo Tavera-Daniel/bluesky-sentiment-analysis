@@ -12,7 +12,16 @@ A Python pipeline that collects public Bluesky posts on a chosen topic and measu
    - Neutral: anything in between
 
 ## Results
-For the research project, the pipeline collected **1,537 posts**, which were cleaned down to **1,437** for analysis.
+The pipeline collected 1,537 posts across three searches (smart glasses, facial recognition and police cameras). VADER classed 665 as positive and 872 as negative.
+
+### Word clouds
+Words are sized by how often they appear in each group of posts.
+
+![Most common words in negative posts](images/all3_negative.png)
+![Most common words in positive posts](images/all3_positive.png)
+
+Both groups share the same core topic words (surveillance, privacy, city, license plate), because positive and negative posts discuss the same issues. The differences show up in the smaller words: negative posts mention *secretly*, *fear*, *arrested* and *ban*, while positive posts lean toward *safety*, *security* and *transparency*.
+
 
 ## Limitations
 VADER scores posts based on individual words, so it can misread sarcasm. Posts were reviewed manually rather than relying on the scores alone, and irrelevant posts were removed by hand.
