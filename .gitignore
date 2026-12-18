@@ -1,0 +1,9 @@
+# Collected data contains other people's handles and posts
+*.csv
+
+# Local secrets
+.env
+config.py
+
+__pycache__/
+.ipynb_checkpoints/
