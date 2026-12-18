@@ -14,8 +14,6 @@ A Python pipeline that collects public Bluesky posts on a chosen topic and measu
 ## Results
 For the research project, the pipeline collected **1,537 posts**, which were cleaned down to **1,437** for analysis.
 
-(Add 2–3 sentences on what you found, e.g. which way sentiment leaned and the main themes, plus your word cloud or chart images)
-
 ## Limitations
 VADER scores posts based on individual words, so it can misread sarcasm. Posts were reviewed manually rather than relying on the scores alone, and irrelevant posts were removed by hand.
 
