@@ -98,7 +98,7 @@ def categorize_sentiment(score):
 
 df['Sentiment_Category'] = df['VADER_Compound'].apply(categorize_sentiment)
 
-display(df[['Text', 'VADER_Compound', 'Sentiment_Category']].head(1000))
+print(df[['Text', 'VADER_Compound', 'Sentiment_Category']].head(1000))
 
 final_output = "bluesky_smart_glasses_vader_sentiment_clean.csv"#final
 df.to_csv(final_output, index=False)
